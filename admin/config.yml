@@ -66,4 +66,5 @@ collections:
               - {label: "Instagram link (https://...)", name: "instagram", widget: "string", required: false}
               - {label: "TikTok link (https://...)", name: "tiktok", widget: "string", required: false}
               - {label: "Facebook link (https://...)", name: "facebook", widget: "string", required: false}
+              - {label: "LinkedIn link (https://...)", name: "linkedin", widget: "string", required: false}
               - {label: "Location", name: "location", widget: "string", required: false}
