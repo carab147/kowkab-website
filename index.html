@@ -127,11 +127,13 @@ header{position:sticky;top:12px;z-index:30;padding-inline:max(2vw,12px)}
 .small{font-size:14px;color:var(--mute);text-align:center;margin-top:20px}
 
 /* team */
-.team{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:28px;margin:56px auto 0;max-width:780px}
-.team img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:28px;background:#fff}
-.team h3{font-size:21px;margin-top:16px}
-.team p{color:var(--acc);font-weight:600}
-.team>div:nth-child(odd){transform:rotate(-2deg)}.team>div:nth-child(even){transform:rotate(2deg)}
+.team{display:flex;flex-wrap:wrap;justify-content:center;gap:48px 64px;margin:56px auto 0}
+.member{width:min(100%,340px);text-align:center}
+.member img{width:100%;height:auto}
+.member .role{color:var(--acc);font-size:15px;font-weight:500;margin-top:18px}
+.member h3{font-size:24px;font-weight:800;margin:2px 0 4px}
+.member a{color:var(--coral);font-weight:700;text-decoration:none}
+.member a:hover{text-decoration:underline}
 .svc .art img{width:100%;height:100%;object-fit:cover}
 .info a{color:var(--acc);font-weight:700;text-decoration:none}.info .v{font-weight:600;color:var(--ink);font-style:normal}
 
@@ -359,7 +361,7 @@ function render(c){
  const pk=c.packages||[];
  document.getElementById('pk').innerHTML=pk.map(p=>`<div class="pkg${p.highlight?' hot':''}"><h3>${esc(p.name)}</h3><p class="for">${esc(p.for)}</p><p class="pr">${esc(p.price||'Price on request')}</p><ul>${(p.features||[]).map(x=>`<li>${esc(typeof x==='string'?x:x.item)}</li>`).join('')}</ul><a class="btn ${p.highlight?'':'p'}" href="#contact">Get a quote</a></div>`).join('');
  const tm=c.team||[];
- document.getElementById('teamList').innerHTML=tm.map(m=>{const im=url(m.photo);return `<div>${im?`<img src="${esc(im)}" alt="${esc(m.name+', '+m.role)}">`:''}<h3>${esc(m.name)}</h3><p>${esc(m.role)}</p></div>`}).join('');
+ document.getElementById('teamList').innerHTML=tm.map(m=>{const im=url(m.photo);const em=String(m.email||'');const ok=/^[^\s@<>"']+@[^\s@<>"']+$/.test(em);return `<div class="member">${im?`<img src="${esc(im)}" alt="${esc(m.name)}">`:''}<p class="role">${esc(m.role)}</p><h3>${esc(m.name)}</h3>${ok?`<a href="mailto:${esc(em)}">${esc(em)}</a>`:''}</div>`}).join('');
  const tr=c.training||{};
  if(tr.intro)document.getElementById('trIntro').textContent=tr.intro;
  document.getElementById('courses').innerHTML=(tr.courses||[]).map(x=>`<div class="course">${x.meta?`<p class="meta">${esc(x.meta)}</p>`:''}<h3>${esc(x.title)}</h3><p>${esc(x.text)}</p></div>`).join('');
