@@ -1,6 +1,9 @@
 backend:
-  name: git-gateway
+  name: github
+  repo: carab147/kowkab-website
   branch: main
+  base_url: https://kowkabmedia.com
+  auth_endpoint: api/auth
 
 site_url: /
 display_url: /
