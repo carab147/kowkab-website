@@ -61,7 +61,7 @@ collections:
             name: "contact"
             widget: "object"
             fields:
-              - {label: "Phone", name: "phone", widget: "string", required: false}
+              - {label: "WhatsApp / Phone", name: "phone", widget: "string", required: false}
               - {label: "Email", name: "email", widget: "string", required: false}
               - {label: "Social media", name: "social", widget: "string", required: false}
               - {label: "Location", name: "location", widget: "string", required: false}
