@@ -63,5 +63,7 @@ collections:
             fields:
               - {label: "WhatsApp / Phone", name: "phone", widget: "string", required: false}
               - {label: "Email", name: "email", widget: "string", required: false}
-              - {label: "Social media", name: "social", widget: "string", required: false}
+              - {label: "Instagram link (https://...)", name: "instagram", widget: "string", required: false}
+              - {label: "TikTok link (https://...)", name: "tiktok", widget: "string", required: false}
+              - {label: "Facebook link (https://...)", name: "facebook", widget: "string", required: false}
               - {label: "Location", name: "location", widget: "string", required: false}

@@ -149,6 +149,23 @@ header{position:sticky;top:12px;z-index:30;padding-inline:max(2vw,12px)}
 .info div{background:var(--card);border-radius:20px;padding:18px 22px;border:1px solid var(--line)}
 .info a.v{color:var(--ink,inherit);font-weight:700;text-decoration:none}.info a.v:hover{color:var(--coral)}
 footer .fct a{color:inherit;text-decoration:none}footer .fct a:hover{text-decoration:underline}
+.info .r{display:flex;gap:16px;align-items:center}
+.info .r>div{background:none;border:0;padding:0;border-radius:0}
+.info .ib{flex:none;width:46px;height:46px;border-radius:14px;background:var(--purple);color:#fff;display:grid;place-items:center}
+.info .r:nth-child(2) .ib,.info .r:nth-child(4) .ib{background:var(--coral)}
+.ic{width:22px;height:22px;display:block}
+.socs{display:flex;gap:10px;margin-top:6px}
+.sb{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--purple);color:#fff;text-decoration:none}
+.sb:nth-child(2){background:var(--coral)}
+.sb .ic,.fs .ic{width:19px;height:19px}
+a.sb:hover{transform:translateY(-2px)}
+.sb.off,.fs.off{opacity:.6;cursor:default}
+footer .fct{display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center;width:100%;margin:0}
+footer .fct>a,footer .fct>span:not(.fso){display:inline-flex;align-items:center;gap:8px}
+footer .fct .ic{width:18px;height:18px;color:#F05C69}
+footer .fso{display:flex;gap:10px;margin-left:auto}
+.fs{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;border:1.5px solid #F05C69;color:#fff}
+footer .fso .ic{color:#fff}
 .info b{display:block;font-size:13px;color:var(--mute);font-weight:600}
 .info span{font-weight:600;color:var(--mute);font-style:italic}
 form{background:var(--card);border-radius:28px;padding:clamp(20px,3vw,36px);display:grid;gap:16px;border:1px solid var(--line)}
@@ -378,11 +395,15 @@ function render(c){
  document.getElementById('trWho').innerHTML=(tr.audience||[]).map(x=>`<span>${esc(typeof x==='string'?x:x.item)}</span>`).join('');
  const tn=document.getElementById('teamNote');tn.textContent=c.team_note||'';tn.hidden=!c.team_note;
  const ct=c.contact||{};
- const row=(l,v,blank,href)=>`<div><b>${l}</b>${v?(href?`<a class="v" href="${esc(href)}"${/^https/.test(href)?' target="_blank" rel="noopener"':''}>${esc(v)}</a>`:`<span class="v">${esc(v)}</span>`):`<span>${blank}</span>`}</div>`;
+ const I={wa:'<path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .8a5 5 0 0 1-2.7-2.7l.8-1-1-2z" fill="currentColor" stroke="none"/>',em:'<rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 6.5 12 13l8.5-6.5"/>',loc:'<path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',soc:'<circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="m8.2 10.8 7.6-3.6M8.2 13.2l7.6 3.6"/>',ig:'<rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/>',tt:'<path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.4 2.6 2.2 4.3 5 4.6"/>',fb:'<path d="M14.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4a20 20 0 0 0-2.4-.1c-2.3 0-3.9 1.4-3.9 4v2.2H8.8v3h2.6V21"/>'};
+ const ic=(k)=>`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${I[k]}</svg>`;
+ const row=(k,l,v,blank,href)=>`<div class="r">${'<span class="ib">'+ic(k)+'</span>'}<div><b>${l}</b>${v?(href?`<a class="v" href="${esc(href)}"${/^https/.test(href)?' target="_blank" rel="noopener"':''}>${esc(v)}</a>`:`<span class="v">${esc(v)}</span>`):`<span>${blank}</span>`}</div></div>`;
  const ph=String(ct.phone||''),dg=ph.replace(/\D/g,''),wa=dg?'https://wa.me/'+(dg.startsWith('0')?'252'+dg.slice(1):dg):'';
  const em=String(ct.email||''),emOk=/^[^\s@<>"']+@[^\s@<>"']+$/.test(em);
- document.getElementById('info').innerHTML=row('WhatsApp / Phone',ph,'Phone number to be added',wa)+row('Email',em,'Email address to be added',emOk?'mailto:'+em:'')+row('Social media',ct.social,'Instagram, TikTok, Facebook to be added')+row('Location',ct.location,'City and country to be added');
- const fc=document.getElementById('fct');if(fc){fc.innerHTML=[emOk?`<a href="mailto:${esc(em)}">${esc(em)}</a>`:'',wa?`<a href="${esc(wa)}" target="_blank" rel="noopener">WhatsApp ${esc(ph)}</a>`:'',ct.location?`<span>${esc(ct.location)}</span>`:''].filter(Boolean).join(' · ');}
+ const so=[['ig','Instagram',url(ct.instagram)],['tt','TikTok',url(ct.tiktok)],['fb','Facebook',url(ct.facebook)]];
+ const soc=(cls)=>so.map(([k,n,h])=>h?`<a class="${cls}" href="${esc(h)}" target="_blank" rel="noopener" aria-label="${n}">${ic(k)}</a>`:`<span class="${cls} off" title="${n} link coming soon" aria-label="${n} (coming soon)">${ic(k)}</span>`).join('');
+ document.getElementById('info').innerHTML=row('wa','WhatsApp / Phone',ph,'Phone number to be added',wa)+row('em','Email',em,'Email address to be added',emOk?'mailto:'+em:'')+`<div class="r"><span class="ib">${ic('soc')}</span><div><b>Social media</b><span class="socs">${soc('sb')}</span></div></div>`+row('loc','Location',ct.location,'City and country to be added');
+ const fc=document.getElementById('fct');if(fc){fc.innerHTML=[emOk?`<a href="mailto:${esc(em)}">${ic('em')}${esc(em)}</a>`:'',wa?`<a href="${esc(wa)}" target="_blank" rel="noopener">${ic('wa')}${esc(ph)}</a>`:'',ct.location?`<span>${ic('loc')}${esc(ct.location)}</span>`:''].filter(Boolean).join('')+`<span class="fso">${soc('fs')}</span>`;}
 }
 fetch('content/site.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(render).catch(()=>render(null));
 
