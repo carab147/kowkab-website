@@ -1,0 +1,66 @@
+backend:
+  name: git-gateway
+  branch: main
+
+site_url: /
+display_url: /
+logo_url: /img/logo-color.png
+media_folder: "img/uploads"
+public_folder: "/img/uploads"
+
+collections:
+  - name: "site"
+    label: "Website"
+    files:
+      - name: "content"
+        label: "Website content"
+        file: "content/site.json"
+        format: "json"
+        fields:
+          - {label: "Headline", name: "headline", widget: "string"}
+          - {label: "Headline accent (italic words)", name: "headline_accent", widget: "string", required: false}
+          - {label: "Hero background image", name: "hero_image", widget: "image", required: false, hint: "Big photo behind the headline. Leave empty for the plain pink background."}
+          - label: "Services"
+            name: "services"
+            widget: "list"
+            fields:
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "Description", name: "text", widget: "text"}
+              - {label: "Picture (leave empty to show the drawing)", name: "image", widget: "image", required: false}
+          - label: "Training department"
+            name: "training"
+            widget: "object"
+            fields:
+              - {label: "Introduction", name: "intro", widget: "text"}
+              - label: "Courses"
+                name: "courses"
+                widget: "list"
+                fields:
+                  - {label: "Course name", name: "title", widget: "string"}
+                  - {label: "Description", name: "text", widget: "text"}
+                  - {label: "Label (e.g. Workshop, 4 weeks)", name: "meta", widget: "string", required: false}
+              - {label: "Who it is for", name: "audience", widget: "list", field: {label: "Group", name: "item", widget: "string"}}
+          - label: "Packages"
+            name: "packages"
+            widget: "list"
+            fields:
+              - {label: "Name", name: "name", widget: "string"}
+              - {label: "Who it is for", name: "for", widget: "string"}
+              - {label: "Price", name: "price", widget: "string", default: "Price on request"}
+              - {label: "Highlight this package", name: "highlight", widget: "boolean", default: false}
+              - {label: "Features", name: "features", widget: "list", field: {label: "Feature", name: "item", widget: "string"}}
+          - label: "Team"
+            name: "team"
+            widget: "list"
+            fields:
+              - {label: "Name", name: "name", widget: "string"}
+              - {label: "Role", name: "role", widget: "string"}
+              - {label: "Photo", name: "photo", widget: "image", required: false}
+          - label: "Contact details"
+            name: "contact"
+            widget: "object"
+            fields:
+              - {label: "Phone", name: "phone", widget: "string", required: false}
+              - {label: "Email", name: "email", widget: "string", required: false}
+              - {label: "Social media", name: "social", widget: "string", required: false}
+              - {label: "Location", name: "location", widget: "string", required: false}

@@ -1,0 +1,137 @@
+{
+  "headline": "We turn ideas into stories",
+  "headline_accent": "that shine.",
+  "hero_image": "",
+  "services": [
+    {
+      "title": "Video production",
+      "text": "Promotional videos, adverts, event coverage and reels, edited with clean cuts, colour and sound.",
+      "image": ""
+    },
+    {
+      "title": "Posters and design",
+      "text": "Posters, flyers, banners and social graphics that catch the eye and carry your message.",
+      "image": ""
+    },
+    {
+      "title": "Social media management",
+      "text": "Strategy, content calendars, posting and community care that grow your audience month after month.",
+      "image": ""
+    },
+    {
+      "title": "Photography",
+      "text": "Corporate, event, product and portrait photography with careful, professional editing.",
+      "image": ""
+    },
+    {
+      "title": "Documentary",
+      "text": "Research-led documentaries and impact stories, told with depth, care and purpose.",
+      "image": ""
+    },
+    {
+      "title": "Film making",
+      "text": "From script to screen: short films, branded films and creative productions with a full crew.",
+      "image": ""
+    }
+  ],
+  "packages": [
+    {
+      "name": "Starter",
+      "for": "For one-off projects",
+      "price": "Price on request",
+      "highlight": false,
+      "features": [
+        "One video, poster set or photo shoot",
+        "Concept and planning session",
+        "Professional editing",
+        "2 rounds of revisions",
+        "Files ready for social media"
+      ]
+    },
+    {
+      "name": "Growth",
+      "for": "For brands building an audience",
+      "price": "Price on request",
+      "highlight": true,
+      "features": [
+        "Monthly social media management",
+        "Content calendar and posting",
+        "Short videos and graphics every month",
+        "Photography for your content",
+        "Monthly results report"
+      ]
+    },
+    {
+      "name": "Studio",
+      "for": "For campaigns and productions",
+      "price": "Price on request",
+      "highlight": false,
+      "features": [
+        "Documentary or branded film",
+        "Script, crew and full production",
+        "Campaign visuals and posters",
+        "Launch content for social media",
+        "Dedicated creative lead"
+      ]
+    }
+  ],
+  "team": [
+    {
+      "name": "Mohamud Omar Jama",
+      "role": "Founder & Creative Director",
+      "photo": "img/mohamud.jpg"
+    },
+    {
+      "name": "Musbah M. Abdisalan",
+      "role": "Chief Marketing Officer",
+      "photo": "img/musbah.jpg"
+    }
+  ],
+  "contact": {
+    "phone": "",
+    "email": "",
+    "social": "",
+    "location": ""
+  },
+  "training": {
+    "intro": "Our training department shares what we do every day. Practical, hands-on courses for young creatives, students and teams who want to tell better stories with a camera, a phone or a design tool.",
+    "courses": [
+      {
+        "title": "Video production and editing",
+        "text": "Plan, shoot and edit a short video from start to finish, including sound and colour.",
+        "meta": "Hands-on course"
+      },
+      {
+        "title": "Mobile filmmaking",
+        "text": "Make professional-looking videos and reels with just your phone.",
+        "meta": "Workshop"
+      },
+      {
+        "title": "Photography",
+        "text": "Camera basics, light, composition and editing for portraits, events and products.",
+        "meta": "Hands-on course"
+      },
+      {
+        "title": "Graphic and poster design",
+        "text": "Design posters and social media graphics that look clean and on-brand.",
+        "meta": "Hands-on course"
+      },
+      {
+        "title": "Social media management",
+        "text": "Content planning, posting, growing an audience and reading your results.",
+        "meta": "Workshop"
+      },
+      {
+        "title": "Documentary storytelling",
+        "text": "Research, interviews and structure for telling real stories on film.",
+        "meta": "Mentorship"
+      }
+    ],
+    "audience": [
+      "Students and young creatives",
+      "NGO and company media teams",
+      "Content creators",
+      "Anyone starting in media"
+    ]
+  }
+}
