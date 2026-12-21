@@ -81,6 +81,36 @@
       "role": "Founder & Creative Director",
       "photo": "img/team-mohamud.png",
       "email": ""
+    },
+    {
+      "name": "Team member name",
+      "role": "Video Editor",
+      "photo": "",
+      "email": ""
+    },
+    {
+      "name": "Team member name",
+      "role": "Photographer",
+      "photo": "",
+      "email": ""
+    },
+    {
+      "name": "Team member name",
+      "role": "Graphic Designer",
+      "photo": "",
+      "email": ""
+    },
+    {
+      "name": "Team member name",
+      "role": "Social Media Manager",
+      "photo": "",
+      "email": ""
+    },
+    {
+      "name": "Team member name",
+      "role": "Documentary Producer",
+      "photo": "",
+      "email": ""
     }
   ],
   "contact": {
@@ -129,5 +159,6 @@
       "Content creators",
       "Anyone starting in media"
     ]
-  }
+  },
+  "team_note": "Sample team profiles shown. Names and photos will be updated soon."
 }
