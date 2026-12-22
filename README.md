@@ -6,4 +6,4 @@ ok
 done
 
 ## Admin panel
-Edit content at https://kowkabmedia.com/admin (sign in with GitHub).
+Edit content at https://kowkabmedia.com/admin (sign in with GitHub account carab147).
