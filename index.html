@@ -177,6 +177,15 @@ textarea{min-height:140px;resize:vertical}
 #sent{display:none;background:var(--soft);border-radius:14px;padding:14px;font-weight:600;color:var(--acc)}
 .note{font-size:14px;color:var(--mute)}
 
+.pnum{display:grid;place-items:center;height:100%;font:800 64px Montserrat,Arial,sans-serif;color:#fff;opacity:.9}
+.svc .art .pnum{min-height:180px}
+#iniProg{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+#iniProg .svc:nth-child(4n+3) .pnum{color:#6F236D}
+.impact{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:20px;margin-top:48px}
+.imp{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px;text-align:center}
+.imp b{display:block;font-size:clamp(36px,5vw,56px);font-weight:800;color:var(--coral);line-height:1.1}
+.imp span{font-weight:600;color:var(--mute)}
+.navx{color:var(--coral)!important}
 /* final cta + footer */
 .end{background:var(--purple);color:#fff;text-align:center;position:relative;overflow:hidden}
 .end h2{color:#fff;font-size:clamp(36px,6vw,80px);font-weight:500;max-width:14ch;margin:0 auto 32px}
@@ -202,7 +211,7 @@ footer p{font-size:14px;width:100%;border-top:1px solid rgba(255,255,255,.12);pa
  <div class="pill">
   <a class="logo" href="#top" aria-label="Kowkab Media Initiative, back to top"><img class="lt" src="img/logo-color.png" alt="Kowkab Media Initiative"><img class="dk" src="img/logo-onpurple.png" alt="Kowkab Media Initiative"></a>
   <nav id="nav" aria-label="Main">
-   <a href="#services">Services</a><a href="#training">Training</a><a href="#process">Process</a><a href="#packages">Packages</a><a href="#team">Team</a><a href="#contact">Contact</a>
+   <a href="#services">Services</a><a class="navx" href="initiative.html">Initiative</a><a href="#process">Process</a><a href="#packages">Packages</a><a href="#team">Team</a><a href="#contact">Contact</a>
   </nav>
   <div class="r">
    <a class="btn p" href="#contact">Start a project</a>
@@ -258,7 +267,7 @@ footer p{font-size:14px;width:100%;border-top:1px solid rgba(255,255,255,.12);pa
 <section class="band state">
  <div class="wrap">
   <p class="lbl">More than content. We tell stories</p>
-  <p class="big">At Kowkab, we believe great media is more than pretty pictures. It’s about finding the <em>right message</em>, building <em>emotion</em>, and turning ideas into a <em>story worth sharing.</em></p>
+  <p class="big" id="stmt">At Kowkab, we believe great media is more than pretty pictures. It’s about finding the <em>right message</em>, building <em>emotion</em>, and turning ideas into a <em>story worth sharing.</em></p>
  </div>
 </section>
 
@@ -267,17 +276,6 @@ footer p{font-size:14px;width:100%;border-top:1px solid rgba(255,255,255,.12);pa
   <p class="lbl">What we do</p>
   <h2>Six services, <em>one creative team</em></h2>
   <div class="svcs" id="svcs"></div>
- </div>
-</section>
-
-<section class="band train" id="training">
- <div class="wrap">
-  <p class="lbl">Kowkab Training</p>
-  <h2>Learn the craft <em>with us</em></h2>
-  <p class="intro" id="trIntro">Our training department shares what we do every day. Practical, hands-on courses for young creatives, students and teams who want to tell better stories with a camera, a phone or a design tool.</p>
-  <div class="courses" id="courses"></div>
-  <div class="who2" id="trWho"></div>
-  <div class="acts"><a class="btn p" href="#contact">Ask about the next course</a></div>
  </div>
 </section>
 
@@ -328,7 +326,7 @@ footer p{font-size:14px;width:100%;border-top:1px solid rgba(255,255,255,.12);pa
     </div>
     <div class="two">
      <label for="f-phone">Phone<input id="f-phone" name="phone" type="tel" autocomplete="tel"></label>
-     <label for="f-service">Service<select id="f-service" name="service"><option>Video production</option><option>Posters and design</option><option>Social media management</option><option>Photography</option><option>Documentary</option><option>Film making</option><option>Training course</option><option>Not sure yet</option></select></label>
+     <label for="f-service">Service<select id="f-service" name="service"><option>Video production</option><option>Posters and design</option><option>Social media management</option><option>Photography</option><option>Documentary</option><option>Film making</option><option>Training course</option><option>Initiative partnership</option><option>Not sure yet</option></select></label>
     </div>
     <label for="f-msg">About your project<textarea id="f-msg" name="message" required placeholder="What do you need, and when?"></textarea></label>
     <button class="btn p" type="submit">Send message</button>
@@ -351,7 +349,7 @@ footer p{font-size:14px;width:100%;border-top:1px solid rgba(255,255,255,.12);pa
 <footer>
  <div class="wrap">
   <img src="img/logo-onpurple.png" alt="Kowkab Media Initiative">
-  <nav aria-label="Footer"><a href="#services">Services</a><a href="#training">Training</a><a href="#process">Process</a><a href="#packages">Packages</a><a href="#team">Team</a><a href="#contact">Contact</a></nav>
+  <nav aria-label="Footer"><a href="#services">Services</a><a class="navx" href="initiative.html">Initiative</a><a href="#process">Process</a><a href="#packages">Packages</a><a href="#team">Team</a><a href="#contact">Contact</a></nav>
   <p class="fct" id="fct"></p>
   <p>© <span id="yr"></span> Kowkab Media Initiative. All rights reserved.</p>
  </div>
@@ -369,31 +367,45 @@ const svc=[
  {t:'Documentary',s:'Research-led documentaries and impact stories, told with depth, care and purpose.',a:S('#FFD0D5','<circle cx="360" cy="70" r="100" fill="#FFE3E6"/><rect x="190" y="50" width="60" height="120" rx="30" fill="#6F236D"/><path d="M160 135 a60 60 0 0 0 120 0" fill="none" stroke="#6F236D" stroke-width="12" stroke-linecap="round"/><path d="M220 195 v45 M185 245 h70" stroke="#6F236D" stroke-width="12" stroke-linecap="round"/><g stroke="#F05C69" stroke-width="10" stroke-linecap="round"><path d="M80 120 v60"/><path d="M110 100 v100"/><path d="M330 100 v100"/><path d="M360 120 v60"/></g>','Illustration of an interview microphone with sound waves')},
  {t:'Film making',s:'From script to screen: short films, branded films and creative productions with a full crew.',a:S('#6F236D','<rect x="110" y="120" width="220" height="140" rx="12" fill="#2B0B2A"/><g transform="rotate(-14 110 120)"><rect x="110" y="80" width="220" height="40" rx="8" fill="#F05C69"/><g fill="#2B0B2A"><path d="M140 80 l30 0 -20 40 -30 0z"/><path d="M200 80 l30 0 -20 40 -30 0z"/><path d="M260 80 l30 0 -20 40 -30 0z"/></g></g><rect x="110" y="120" width="220" height="30" fill="#F05C69"/><g fill="#2B0B2A"><path d="M140 120 l30 0 -20 30 -30 0z"/><path d="M200 120 l30 0 -20 30 -30 0z"/><path d="M260 120 l30 0 -20 30 -30 0z"/></g><rect x="135" y="175" width="120" height="10" rx="5" fill="#FFB3BA"/><rect x="135" y="200" width="80" height="10" rx="5" fill="#8F3A8D"/><rect x="135" y="225" width="100" height="10" rx="5" fill="#8F3A8D"/>','Illustration of a film clapperboard')}
 ];
+const G=id=>document.getElementById(id)||{style:{setProperty(){}},classList:{add(){}},set innerHTML(v){},set textContent(v){},set hidden(v){}};
 const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
 const url=x=>{x=String(x||'');return /^(https:\/\/|\/|img\/)/.test(x)&&!/["'<>\s]/.test(x)?x.replace(/^\//,''):''};
 const tk=['Video production','Posters','Social media','Photography','Documentary','Film making'];
-document.getElementById('tick').innerHTML=[...tk,...tk,...tk,...tk].map(x=>`<span>${x}</span>`).join('');
+G('tick').innerHTML=[...tk,...tk,...tk,...tk].map(x=>`<span>${x}</span>`).join('');
 const steps=[['Brief','We learn your goals, your audience and the message you want to share.'],['Plan','Concept, script, schedule and budget, agreed together.'],['Create','We shoot, design and produce with care.'],['Review','You see the first version and share your feedback.'],['Deliver','Final files in every format you need, ready to post.']];
-document.getElementById('steps').innerHTML=steps.map((s,k)=>`<div class="step"><h3>${s[0]}</h3><p>${s[1]}</p><span class="n">${k+1}</span></div>`).join('');
+const drawSteps=st=>G('steps').innerHTML=st.map((s,k)=>`<div class="step"><h3>${s[0]}</h3><p>${s[1]}</p><span class="n">${k+1}</span></div>`).join('');drawSteps(steps);
 const why=[['One team, every service','Video, design, social media and film together, so your brand stays consistent.'],['Story first','We start with what you want people to feel and do.'],['Professional quality','Skilled crew, modern equipment and careful post-production.'],['On time, on brief','Clear timelines and regular updates from start to finish.']];
-document.getElementById('why').innerHTML=why.map(w=>`<div><h3>${w[0]}</h3><p>${w[1]}</p></div>`).join('');
-document.getElementById('yr').textContent=new Date().getFullYear();
+const drawWhy=w2=>G('why').innerHTML=w2.map(w=>`<div><h3>${w[0]}</h3><p>${w[1]}</p></div>`).join('');
+drawWhy(why);
+G('yr').textContent=new Date().getFullYear();
 function render(c){
  c=c||{};
- const hb=url(c.hero_image);const ht=document.getElementById('htop');if(hb){ht.style.setProperty('--hb',`url("${hb}")`);ht.classList.add('bg')}
- if(c.headline)document.getElementById('h1').innerHTML=esc(c.headline)+(c.headline_accent?` <em>${esc(c.headline_accent)}</em>`:'');
+ const hb=url(c.hero_image);const ht=G('htop');if(hb){ht.style.setProperty('--hb',`url("${hb}")`);ht.classList.add('bg')}
+ if(c.headline)G('h1').innerHTML=esc(c.headline)+(c.headline_accent?` <em>${esc(c.headline_accent)}</em>`:'');
  const sv=(c.services&&c.services.length?c.services:svc.map(x=>({title:x.t,text:x.s})));
- document.getElementById('svcs').innerHTML=sv.map((x,k)=>{const im=url(x.image);const art=im?`<img src="${esc(im)}" alt="${esc(x.title)}">`:(svc[k]?svc[k].a:'');return `<article class="svc"><div class="art">${art}</div><h3>${esc(x.title)}</h3><p>${esc(x.text)}</p></article>`}).join('');
+ G('svcs').innerHTML=sv.map((x,k)=>{const im=url(x.image);const art=im?`<img src="${esc(im)}" alt="${esc(x.title)}">`:(svc[k]?svc[k].a:'');return `<article class="svc"><div class="art">${art}</div><h3>${esc(x.title)}</h3><p>${esc(x.text)}</p></article>`}).join('');
  const pk=c.packages||[];
- document.getElementById('pk').innerHTML=pk.map(p=>`<div class="pkg${p.highlight?' hot':''}"><h3>${esc(p.name)}</h3><p class="for">${esc(p.for)}</p><p class="pr">${esc(p.price||'Price on request')}</p><ul>${(p.features||[]).map(x=>`<li>${esc(typeof x==='string'?x:x.item)}</li>`).join('')}</ul><a class="btn ${p.highlight?'':'p'}" href="#contact">Get a quote</a></div>`).join('');
+ G('pk').innerHTML=pk.map(p=>`<div class="pkg${p.highlight?' hot':''}"><h3>${esc(p.name)}</h3><p class="for">${esc(p.for)}</p><p class="pr">${esc(p.price||'Price on request')}</p><ul>${(p.features||[]).map(x=>`<li>${esc(typeof x==='string'?x:x.item)}</li>`).join('')}</ul><a class="btn ${p.highlight?'':'p'}" href="#contact">Get a quote</a></div>`).join('');
+ if(c.statement)G('stmt').textContent=c.statement;
+ if(c.steps&&c.steps.length)drawSteps(c.steps.map(x=>[esc(x.title),esc(x.text)]));
+ if(c.why&&c.why.length)drawWhy(c.why.map(x=>[esc(x.title),esc(x.text)]));
+ const ini=c.initiative||{};
+ if(ini.headline)G('iniH1').innerHTML=esc(ini.headline)+(ini.headline_accent?` <em>${esc(ini.headline_accent)}</em>`:'');
+ if(ini.intro)G('iniIntro').textContent=ini.intro;
+ if(ini.mission)G('iniMission').textContent=ini.mission;
+ const ib=url(ini.hero_image);if(ib){const h=G('iniTop');h.style.setProperty('--hb',`url("${ib}")`);h.classList.add('bg')}
+ const pc=['#6F236D','#F05C69','#FFE3E6','#3A0E38'];
+ G('iniProg').innerHTML=(ini.programs||[]).map((p,k)=>{const im=url(p.image);return `<article class="svc"><div class="art" style="background:${pc[k%4]}">${im?`<img src="${esc(im)}" alt="${esc(p.title)}">`:`<span class="pnum">${String(k+1).padStart(2,'0')}</span>`}</div><h3>${esc(p.title)}</h3><p>${esc(p.text)}</p></article>`}).join('');
+ G('iniImpact').innerHTML=(ini.impact||[]).map(x=>`<div class="imp"><b>${esc(x.number)}</b><span>${esc(x.label)}</span></div>`).join('');
+ G('iniInv').innerHTML=(ini.involve||[]).map(x=>`<div><h3>${esc(x.title)}</h3><p>${esc(x.text)}</p></div>`).join('');
  const tm=c.team||[];
  const pal=['#6F236D','#F05C69','#FFB3BA','#C98BC6','#F05C69','#6F236D'];
- document.getElementById('teamList').innerHTML=tm.map((m,k)=>{const im=url(m.photo)||'img/team-placeholder.svg';const em=String(m.email||'');const ok=/^[^\s@<>"']+@[^\s@<>"']+$/.test(em);return `<div class="member"><div class="pic"><div class="sq" style="background:${pal[k%pal.length]}"></div><img src="${esc(im)}" alt="${esc(m.name)}" loading="lazy"></div><h3>${esc(m.name)}</h3><p class="role">${esc(m.role)}</p>${ok?`<a href="mailto:${esc(em)}">${esc(em)}</a>`:''}</div>`}).join('');
+ G('teamList').innerHTML=tm.map((m,k)=>{const im=url(m.photo)||'img/team-placeholder.svg';const em=String(m.email||'');const ok=/^[^\s@<>"']+@[^\s@<>"']+$/.test(em);return `<div class="member"><div class="pic"><div class="sq" style="background:${pal[k%pal.length]}"></div><img src="${esc(im)}" alt="${esc(m.name)}" loading="lazy"></div><h3>${esc(m.name)}</h3><p class="role">${esc(m.role)}</p>${ok?`<a href="mailto:${esc(em)}">${esc(em)}</a>`:''}</div>`}).join('');
  const tr=c.training||{};
- if(tr.intro)document.getElementById('trIntro').textContent=tr.intro;
- document.getElementById('courses').innerHTML=(tr.courses||[]).map(x=>`<div class="course">${x.meta?`<p class="meta">${esc(x.meta)}</p>`:''}<h3>${esc(x.title)}</h3><p>${esc(x.text)}</p></div>`).join('');
- document.getElementById('trWho').innerHTML=(tr.audience||[]).map(x=>`<span>${esc(typeof x==='string'?x:x.item)}</span>`).join('');
- const tn=document.getElementById('teamNote');tn.textContent=c.team_note||'';tn.hidden=!c.team_note;
+ if(tr.intro)G('trIntro').textContent=tr.intro;
+ G('courses').innerHTML=(tr.courses||[]).map(x=>`<div class="course">${x.meta?`<p class="meta">${esc(x.meta)}</p>`:''}<h3>${esc(x.title)}</h3><p>${esc(x.text)}</p></div>`).join('');
+ G('trWho').innerHTML=(tr.audience||[]).map(x=>`<span>${esc(typeof x==='string'?x:x.item)}</span>`).join('');
+ const tn=G('teamNote');tn.textContent=c.team_note||'';tn.hidden=!c.team_note;
  const ct=c.contact||{};
  const I={wa:'<path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .8a5 5 0 0 1-2.7-2.7l.8-1-1-2z" fill="currentColor" stroke="none"/>',em:'<rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 6.5 12 13l8.5-6.5"/>',loc:'<path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',soc:'<circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="m8.2 10.8 7.6-3.6M8.2 13.2l7.6 3.6"/>',ig:'<rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/>',tt:'<path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.4 2.6 2.2 4.3 5 4.6"/>',li:'<rect x="3.5" y="3.5" width="17" height="17" rx="3"/><path d="M8 10.5V17M8 7.3v.2M12 17v-6.5M12 13.5c0-1.8 1-3 2.5-3s2.3 1 2.3 3V17"/>',fb:'<path d="M14.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4a20 20 0 0 0-2.4-.1c-2.3 0-3.9 1.4-3.9 4v2.2H8.8v3h2.6V21"/>'};
  const ic=(k)=>`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${I[k]}</svg>`;
@@ -402,20 +414,20 @@ function render(c){
  const em=String(ct.email||''),emOk=/^[^\s@<>"']+@[^\s@<>"']+$/.test(em);
  const so=[['ig','Instagram',url(ct.instagram)],['tt','TikTok',url(ct.tiktok)],['fb','Facebook',url(ct.facebook)],['li','LinkedIn',url(ct.linkedin)]];
  const soc=(cls)=>so.map(([k,n,h])=>h?`<a class="${cls}" href="${esc(h)}" target="_blank" rel="noopener" aria-label="${n}">${ic(k)}</a>`:`<span class="${cls} off" title="${n} link coming soon" aria-label="${n} (coming soon)">${ic(k)}</span>`).join('');
- document.getElementById('info').innerHTML=row('wa','WhatsApp / Phone',ph,'Phone number to be added',wa)+row('em','Email',em,'Email address to be added',emOk?'mailto:'+em:'')+`<div class="r"><span class="ib">${ic('soc')}</span><div><b>Social media</b><span class="socs">${soc('sb')}</span></div></div>`+row('loc','Location',ct.location,'City and country to be added');
- const fc=document.getElementById('fct');if(fc){fc.innerHTML=[emOk?`<a href="mailto:${esc(em)}">${ic('em')}${esc(em)}</a>`:'',wa?`<a href="${esc(wa)}" target="_blank" rel="noopener">${ic('wa')}${esc(ph)}</a>`:'',ct.location?`<span>${ic('loc')}${esc(ct.location)}</span>`:''].filter(Boolean).join('')+`<span class="fso">${soc('fs')}</span>`;}
+ G('info').innerHTML=row('wa','WhatsApp / Phone',ph,'Phone number to be added',wa)+row('em','Email',em,'Email address to be added',emOk?'mailto:'+em:'')+`<div class="r"><span class="ib">${ic('soc')}</span><div><b>Social media</b><span class="socs">${soc('sb')}</span></div></div>`+row('loc','Location',ct.location,'City and country to be added');
+ const fc=G('fct');if(fc){fc.innerHTML=[emOk?`<a href="mailto:${esc(em)}">${ic('em')}${esc(em)}</a>`:'',wa?`<a href="${esc(wa)}" target="_blank" rel="noopener">${ic('wa')}${esc(ph)}</a>`:'',ct.location?`<span>${ic('loc')}${esc(ct.location)}</span>`:''].filter(Boolean).join('')+`<span class="fso">${soc('fs')}</span>`;}
 }
 fetch('content/site.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(render).catch(()=>render(null));
 
 
-const nav=document.getElementById('nav'),menu=document.getElementById('menu');
+const nav=G('nav'),menu=G('menu');
 menu.addEventListener('click',()=>{const o=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(o))});
 nav.addEventListener('click',e=>{if(e.target.closest('a')){nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}});
 
-const form=document.getElementById('form'),sent=document.getElementById('sent');
+const form=G('form'),sent=G('sent');
 form.addEventListener('submit',e=>{
  e.preventDefault();
- const nm=document.getElementById('f-name').value.trim(),em=document.getElementById('f-email').value.trim(),ms=document.getElementById('f-msg').value.trim();
+ const nm=G('f-name').value.trim(),em=G('f-email').value.trim(),ms=G('f-msg').value.trim();
  sent.style.display='block';
  if(!nm||!em||!ms){sent.textContent='Please add your name, email and a short note about your project.';return}
  sent.textContent='Thanks, '+nm+'. This preview form is not connected to an inbox yet, so your message was not sent.';

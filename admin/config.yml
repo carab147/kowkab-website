@@ -23,6 +23,7 @@ collections:
           - {label: "Headline", name: "headline", widget: "string"}
           - {label: "Headline accent (italic words)", name: "headline_accent", widget: "string", required: false}
           - {label: "Hero background image", name: "hero_image", widget: "image", required: false, hint: "Big photo behind the headline. Leave empty for the plain pink background."}
+          - {label: "Statement (big text under the hero)", name: "statement", widget: "text", required: false}
           - label: "Services"
             name: "services"
             widget: "list"
@@ -30,7 +31,35 @@ collections:
               - {label: "Title", name: "title", widget: "string"}
               - {label: "Description", name: "text", widget: "text"}
               - {label: "Picture (leave empty to show the drawing)", name: "image", widget: "image", required: false}
-          - label: "Training department"
+          - label: "Initiative page (non-profit)"
+            name: "initiative"
+            widget: "object"
+            fields:
+              - {label: "Headline", name: "headline", widget: "string"}
+              - {label: "Headline accent (italic words)", name: "headline_accent", widget: "string", required: false}
+              - {label: "Hero background image", name: "hero_image", widget: "image", required: false}
+              - {label: "Introduction", name: "intro", widget: "text"}
+              - {label: "Mission", name: "mission", widget: "text"}
+              - label: "Programs"
+                name: "programs"
+                widget: "list"
+                fields:
+                  - {label: "Title", name: "title", widget: "string"}
+                  - {label: "Description", name: "text", widget: "text"}
+                  - {label: "Picture", name: "image", widget: "image", required: false}
+              - label: "Impact numbers"
+                name: "impact"
+                widget: "list"
+                fields:
+                  - {label: "Number (e.g. 120+)", name: "number", widget: "string"}
+                  - {label: "Label", name: "label", widget: "string"}
+              - label: "Ways to get involved"
+                name: "involve"
+                widget: "list"
+                fields:
+                  - {label: "Title", name: "title", widget: "string"}
+                  - {label: "Description", name: "text", widget: "text"}
+          - label: "Training department (on the Initiative page)"
             name: "training"
             widget: "object"
             fields:
@@ -43,6 +72,18 @@ collections:
                   - {label: "Description", name: "text", widget: "text"}
                   - {label: "Label (e.g. Workshop, 4 weeks)", name: "meta", widget: "string", required: false}
               - {label: "Who it is for", name: "audience", widget: "list", field: {label: "Group", name: "item", widget: "string"}}
+          - label: "How we work (steps)"
+            name: "steps"
+            widget: "list"
+            fields:
+              - {label: "Step", name: "title", widget: "string"}
+              - {label: "Description", name: "text", widget: "text"}
+          - label: "Why Kowkab"
+            name: "why"
+            widget: "list"
+            fields:
+              - {label: "Title", name: "title", widget: "string"}
+              - {label: "Description", name: "text", widget: "text"}
           - label: "Packages"
             name: "packages"
             widget: "list"

@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kowkab Media Initiative | Non-profit programs and training</title>
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32.png">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<meta name="description" content="Kowkab Media Initiative is a creative media studio for video production, posters and design, social media management, photography, documentary, film making and training.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,600;1,700&display=swap">
+<style>
+:root{color-scheme:light dark;
+--coral:#F05C69;--purple:#6F236D;
+--bg:light-dark(#FDF3F4,#1A0819);--card:light-dark(#FFFFFF,#2A0F28);--soft:light-dark(#F8E4E7,#240C22);
+--ink:light-dark(#1F0B1E,#FBEAF8);--mute:light-dark(#5E475C,#D7C0D4);--acc:light-dark(#6F236D,#FFB3BA);
+--line:light-dark(#EBD3D8,#43203F);--dark:#3A0E38}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:110px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Montserrat,Arial,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+h1,h2,h3,p{margin:0}
+em{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:700;color:var(--acc)}
+.wrap{max-width:1240px;margin-inline:auto;padding-inline:max(4vw,16px)}
+.band{padding-block:clamp(56px,8vw,120px)}
+.lbl{font-size:14px;font-weight:600;color:var(--mute);text-align:center;margin-bottom:20px}
+h2{font-size:clamp(30px,4.2vw,52px);line-height:1.08;font-weight:600;text-align:center;letter-spacing:-.5px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:50px;padding:0 26px;border-radius:999px;font:700 15px Montserrat,Arial,sans-serif;text-decoration:none;cursor:pointer;border:2px solid transparent;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.p{background:var(--purple);color:#fff}
+.btn.o{border-color:var(--acc);color:var(--acc);background:transparent;box-shadow:3px 3px 0 var(--acc)}
+.btn.c{background:var(--coral);color:#2B0F2A}
+a:focus-visible,.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+
+/* nav */
+header{position:sticky;top:12px;z-index:30;padding-inline:max(2vw,12px)}
+.pill{max-width:1240px;margin:auto;background:var(--card);border-radius:28px;box-shadow:0 8px 30px rgba(111,35,109,.10);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:10px 12px 10px 22px}
+.pill .logo img{height:44px;width:auto}
+.pill .dk{display:none}
+.pill nav{display:flex;gap:2px}
+.pill nav a{padding:10px 14px;border-radius:999px;text-decoration:none;color:var(--mute);font-weight:600;font-size:15px}
+.pill nav a:hover{color:var(--acc);background:var(--soft)}
+.pill .r{display:flex;gap:8px;align-items:center}
+.dots{display:none;width:48px;height:48px;border:0;border-radius:14px;background:var(--soft);cursor:pointer;place-items:center}
+.dots i{display:grid;grid-template-columns:repeat(2,9px);gap:5px}
+.dots b{width:9px;height:9px;border-radius:50%;background:var(--purple)}
+@media(max-width:900px){.pill nav{display:none;position:absolute;left:12px;right:12px;top:76px;background:var(--card);border-radius:24px;padding:12px;flex-direction:column;box-shadow:0 8px 30px rgba(111,35,109,.15)}.pill nav.open{display:flex}.pill nav a{padding:14px}.dots{display:grid}}
+@media(max-width:480px){.pill .r .btn{display:none}}
+
+/* hero */
+.hero{text-align:center;padding-top:clamp(56px,7vw,96px)}
+.hero .tag{font-size:14px;font-weight:600;display:flex;gap:10px;justify-content:center;flex-wrap:wrap;color:var(--ink)}
+.hero .tag span+span::before{content:"•";margin-right:10px;color:var(--coral)}
+.hero h1{font-size:clamp(38px,6.4vw,84px);line-height:1.04;font-weight:500;letter-spacing:-1.5px;margin:20px auto 32px;max-width:15ch}
+.hero h1 em{display:block}
+.htop{border-radius:36px;padding:clamp(8px,2vw,24px) 0}
+.htop.bg{background:linear-gradient(rgba(42,8,40,.66),rgba(42,8,40,.66)),var(--hb) center/cover no-repeat;padding:clamp(48px,7vw,96px) clamp(16px,4vw,48px);color:#fff}
+.htop.bg .tag{color:#fff}.htop.bg h1{color:#fff}.htop.bg em{color:#FFB3BA}
+.htop.bg .btn.o{color:#fff;border-color:#fff;box-shadow:3px 3px 0 #FFB3BA}
+
+.cards{display:grid;grid-template-columns:1fr 1.15fr 1fr;gap:clamp(12px,2vw,28px);align-items:center;margin-top:clamp(40px,6vw,72px)}
+.cards .t{border-radius:28px;overflow:hidden;aspect-ratio:4/5;box-shadow:0 20px 50px rgba(58,14,56,.18)}
+.cards .t svg{width:100%;height:100%;display:block}
+.cards .a{transform:rotate(-5deg) translateY(30px)}
+.cards .c{transform:rotate(5deg) translateY(30px)}
+@media(max-width:640px){.cards{grid-template-columns:1fr 1fr}.cards .b{grid-column:1/-1;order:-1;aspect-ratio:16/11}.cards .a,.cards .c{transform:none}}
+
+/* ticker */
+.tick{background:var(--purple);color:#fff;overflow:hidden;margin-top:clamp(48px,6vw,80px);transform:rotate(-1.5deg);width:104%;margin-left:-2%}
+.tick div{display:flex;gap:40px;padding:18px 0;white-space:nowrap;width:max-content;animation:mq 30s linear infinite;font-weight:700;font-size:clamp(18px,2.4vw,28px)}
+.tick span::after{content:"✦";color:var(--coral);margin-left:40px}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* statement */
+.state p.big{font-size:clamp(24px,3.4vw,44px);line-height:1.3;text-align:center;max-width:26ch;margin:auto;font-weight:500;letter-spacing:-.5px}
+
+/* services */
+.svcs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:clamp(20px,3vw,36px);margin-top:56px}
+.svc .art{border-radius:26px;overflow:hidden;aspect-ratio:16/11}
+.svc .art svg{width:100%;height:100%;display:block}
+.svc h3{font-size:21px;font-weight:700;color:var(--acc);margin:20px 0 6px}
+.svc p{color:var(--mute)}
+
+/* process */
+.proc{background:var(--dark);color:#fff}
+.proc h2{color:#fff}.proc em{color:#FFB3BA}.proc .lbl{color:#E3C6E0}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:16px;margin-top:56px}
+.step{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:24px;padding:28px 24px;display:flex;flex-direction:column;gap:10px;min-height:230px}
+.step .n{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-size:54px;line-height:1;color:var(--coral);margin-top:auto;order:3}
+.step h3{font-size:20px;font-weight:700}
+.step p{color:#E3C6E0;font-size:15px}
+
+/* why */
+.why{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:20px;margin-top:56px}
+.train{background:var(--coral);color:#2B0F2A}
+.train .lbl{color:#4A1449}.train h2{color:#2B0F2A}.train em{color:#4A1449}
+.train .intro{font-size:18px;max-width:62ch;margin:20px auto 0;text-align:center;color:#3A0E38}
+.courses{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;margin-top:48px}
+.course{background:#FFF7F8;border-radius:24px;padding:28px;display:flex;flex-direction:column;gap:8px}
+.course h3{font-size:20px;color:#6F236D}
+.course p{color:#4E3A4C;font-size:15px}
+.course .meta{font-size:13px;font-weight:700;color:#C23847}
+.who2{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:32px}
+.who2 span{background:#2B0F2A;color:#fff;border-radius:999px;padding:10px 18px;font-weight:600;font-size:14px}
+.train .acts{text-align:center;margin-top:36px}
+.why div{background:var(--card);border-radius:24px;padding:28px;border:1px solid var(--line)}
+.why h3{font-size:19px;color:var(--acc);margin-bottom:8px}
+.why p{color:var(--mute);font-size:15px}
+
+/* packages */
+.pk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:20px;margin-top:56px;align-items:stretch}
+.pkg{background:var(--card);border:1px solid var(--line);border-radius:28px;padding:32px;display:flex;flex-direction:column;gap:14px}
+.pkg.hot{background:var(--purple);color:#fff;border-color:var(--purple)}
+.pkg h3{font-size:24px;font-weight:800}
+.pkg .for{color:var(--mute);font-size:15px}
+.pkg.hot .for,.pkg.hot li{color:#F3DFF1}
+.pkg .pr{font-family:'Playfair Display',Georgia,serif;font-style:italic;font-weight:700;font-size:30px;color:var(--acc)}
+.pkg.hot .pr{color:#FFB3BA}
+.pkg ul{list-style:none;padding:0;margin:6px 0 10px;display:grid;gap:10px}
+.pkg li{padding-left:28px;position:relative;color:var(--mute);font-size:15px}
+.pkg li::before{content:"";position:absolute;left:0;top:5px;width:16px;height:16px;border-radius:50%;background:var(--coral)}
+.pkg .btn{margin-top:auto}
+.pkg.hot .btn{background:var(--coral);color:#2B0F2A}
+.small{font-size:14px;color:var(--mute);text-align:center;margin-top:20px}
+
+/* team */
+.team{display:grid;grid-template-columns:repeat(3,1fr);gap:48px 36px;margin:56px auto 0;max-width:1040px}
+@media(max-width:860px){.team{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:520px){.team{grid-template-columns:1fr;max-width:340px}}
+.member{text-align:left}
+.pic{position:relative;width:100%;aspect-ratio:1/1.12;overflow:hidden}
+.pic .sq{position:absolute;left:0;right:0;bottom:0;height:76%;border-radius:6px}
+.pic img{position:absolute;left:50%;bottom:0;transform:translateX(-50%);height:98%;width:auto;max-width:none}
+.member h3{font-size:21px;font-weight:700;margin:18px 0 6px}
+.member .role{color:var(--mute);font-size:11.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase}
+.member a{display:inline-block;margin-top:8px;color:var(--coral);font-weight:700;font-size:14px;text-decoration:none}
+.member a:hover{text-decoration:underline}
+.sample{font-size:13px;color:var(--mute);text-align:center;margin-top:36px}
+.svc .art img{width:100%;height:100%;object-fit:cover}
+.info a{color:var(--acc);font-weight:700;text-decoration:none}.info .v{font-weight:600;color:var(--ink);font-style:normal}
+
+/* contact */
+.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,4vw,56px);margin-top:56px;align-items:start}
+@media(max-width:820px){.ct{grid-template-columns:1fr}}
+.info{display:grid;gap:12px}
+.info div{background:var(--card);border-radius:20px;padding:18px 22px;border:1px solid var(--line)}
+.info a.v{color:var(--ink,inherit);font-weight:700;text-decoration:none}.info a.v:hover{color:var(--coral)}
+footer .fct a{color:inherit;text-decoration:none}footer .fct a:hover{text-decoration:underline}
+.info .r{display:flex;gap:16px;align-items:center}
+.info .r>div{background:none;border:0;padding:0;border-radius:0}
+.info .ib{flex:none;width:46px;height:46px;border-radius:14px;background:var(--purple);color:#fff;display:grid;place-items:center}
+.info .r:nth-child(2) .ib,.info .r:nth-child(4) .ib{background:var(--coral)}
+.ic{width:22px;height:22px;display:block}
+.socs{display:flex;gap:10px;margin-top:6px}
+.sb{width:38px;height:38px;border-radius:50%;display:grid;place-items:center;background:var(--purple);color:#fff;text-decoration:none}
+.sb:nth-child(even){background:var(--coral)}
+.sb .ic,.fs .ic{width:19px;height:19px}
+.info a.sb,.info a.sb:hover{color:#fff}
+a.sb:hover{transform:translateY(-2px)}
+.sb.off,.fs.off{opacity:.6;cursor:default}
+footer .fct{display:flex;flex-wrap:wrap;gap:10px 26px;align-items:center;width:100%;margin:0}
+footer .fct>a,footer .fct>span:not(.fso){display:inline-flex;align-items:center;gap:8px}
+footer .fct .ic{width:18px;height:18px;color:#F05C69}
+footer .fso{display:flex;gap:10px;margin-left:auto}
+.fs{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;border:1.5px solid #F05C69;color:#fff}
+footer .fso .ic{color:#fff}
+.info b{display:block;font-size:13px;color:var(--mute);font-weight:600}
+.info span{font-weight:600;color:var(--mute);font-style:italic}
+form{background:var(--card);border-radius:28px;padding:clamp(20px,3vw,36px);display:grid;gap:16px;border:1px solid var(--line)}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select,textarea{font:16px Montserrat,Arial,sans-serif;padding:12px 16px;border-radius:14px;border:2px solid var(--line);background:var(--bg);color:var(--ink);min-height:50px;width:100%}
+textarea{min-height:140px;resize:vertical}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:16px}
+#sent{display:none;background:var(--soft);border-radius:14px;padding:14px;font-weight:600;color:var(--acc)}
+.note{font-size:14px;color:var(--mute)}
+
+.pnum{display:grid;place-items:center;height:100%;font:800 64px Montserrat,Arial,sans-serif;color:#fff;opacity:.9}
+.svc .art .pnum{min-height:180px}
+#iniProg{grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+#iniProg .svc:nth-child(4n+3) .pnum{color:#6F236D}
+.impact{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:20px;margin-top:48px}
+.imp{background:var(--card);border:1px solid var(--line);border-radius:24px;padding:28px;text-align:center}
+.imp b{display:block;font-size:clamp(36px,5vw,56px);font-weight:800;color:var(--coral);line-height:1.1}
+.imp span{font-weight:600;color:var(--mute)}
+.navx{color:var(--coral)!important}
+/* final cta + footer */
+.end{background:var(--purple);color:#fff;text-align:center;position:relative;overflow:hidden}
+.end h2{color:#fff;font-size:clamp(36px,6vw,80px);font-weight:500;max-width:14ch;margin:0 auto 32px}
+.end em{color:#FFB3BA}
+.end svg{position:absolute;inset:auto 0 0 0;width:100%;height:auto;opacity:.9;pointer-events:none}
+.end .wrap{position:relative}
+footer{background:#2A0A28;color:#E3C6E0;padding-block:40px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:center}
+footer img{height:56px;width:auto}
+footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+footer a{color:#E3C6E0;text-decoration:none;font-weight:600;font-size:15px}
+footer a:hover{color:#FFB3BA}
+footer p{font-size:14px;width:100%;border-top:1px solid rgba(255,255,255,.12);padding-top:18px}
+
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .pill .lt{display:none}:root:not([data-theme=light]) .pill .dk{display:block}}
+:root[data-theme=dark] .pill .lt{display:none}:root[data-theme=dark] .pill .dk{display:block}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.tick div{animation:none}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="pill">
+  <a class="logo" href="index.html" aria-label="Kowkab Media Initiative, studio home"><img class="lt" src="img/logo-color.png" alt="Kowkab Media Initiative"><img class="dk" src="img/logo-onpurple.png" alt="Kowkab Media Initiative"></a>
+  <nav id="nav" aria-label="Main">
+   <a href="index.html">Studio</a><a href="#programs">Programs</a><a href="#training">Training</a><a href="#impact">Impact</a><a href="#involve">Get involved</a><a href="#contact">Contact</a>
+  </nav>
+  <div class="r">
+   <a class="btn p" href="#involve">Partner with us</a>
+   <button class="dots" id="menu" aria-label="Open menu" aria-expanded="false" aria-controls="nav"><i><b></b><b></b><b></b><b></b></i></button>
+  </div>
+ </div>
+</header>
+
+<main id="top">
+<section class="hero">
+ <div class="wrap">
+  <div class="htop" id="iniTop">
+  <p class="tag"><span>Non-profit</span><span>Training</span><span>Community</span><span>Youth</span></p>
+  <h1 id="iniH1">Media that builds <em>communities.</em></h1>
+  <p class="intro" id="iniIntro" style="max-width:60ch;margin:0 auto 28px;font-size:18px">Kowkab Media Initiative is the non-profit side of Kowkab. We train young creatives, tell community stories and help local organisations be seen and heard.</p>
+  <a class="btn o" href="#involve">Get involved</a>
+  </div>
+ </div>
+</section>
+
+<section class="band state">
+ <div class="wrap">
+  <p class="lbl">Our mission</p>
+  <p class="big" id="iniMission">To give young people in Puntland and across Somalia the skills, tools and platform to tell their own stories, and to use media for education, peace and development.</p>
+ </div>
+</section>
+
+<section class="band" id="programs" style="padding-top:0">
+ <div class="wrap">
+  <p class="lbl">Our programs</p>
+  <h2>What the initiative <em>does</em></h2>
+  <div class="svcs" id="iniProg"></div>
+ </div>
+</section>
+
+<section class="band train" id="training">
+ <div class="wrap">
+  <p class="lbl">Kowkab Training Academy</p>
+  <h2>Learn the craft <em>with us</em></h2>
+  <p class="intro" id="trIntro">Our training department shares what we do every day. Practical, hands-on courses for young creatives, students and teams who want to tell better stories with a camera, a phone or a design tool.</p>
+  <div class="courses" id="courses"></div>
+  <div class="who2" id="trWho"></div>
+  <div class="acts"><a class="btn p" href="#contact">Join the next course</a></div>
+ </div>
+</section>
+
+<section class="band" id="impact" style="background:var(--soft)">
+ <div class="wrap">
+  <p class="lbl">Our impact</p>
+  <h2>Small team, <em>growing reach</em></h2>
+  <div class="impact" id="iniImpact"></div>
+ </div>
+</section>
+
+<section class="band" id="involve">
+ <div class="wrap">
+  <p class="lbl">Get involved</p>
+  <h2>Help us tell <em>more stories</em></h2>
+  <div class="why" id="iniInv"></div>
+ </div>
+</section>
+
+<section class="band" id="contact" style="background:var(--soft)">
+ <div class="wrap">
+  <p class="lbl">Contact</p>
+  <h2>Partner with <em>the initiative</em></h2>
+  <div class="ct">
+   <div class="info" id="info"></div>
+   <form id="form" novalidate>
+    <div class="two">
+     <label for="f-name">Your name<input id="f-name" name="name" autocomplete="name" required></label>
+     <label for="f-email">Email<input id="f-email" name="email" type="email" autocomplete="email" required></label>
+    </div>
+    <div class="two">
+     <label for="f-phone">Phone<input id="f-phone" name="phone" type="tel" autocomplete="tel"></label>
+     <label for="f-service">Service<select id="f-service" name="service"><option>Video production</option><option>Posters and design</option><option>Social media management</option><option>Photography</option><option>Documentary</option><option>Film making</option><option>Training course</option><option>Not sure yet</option></select></label>
+    </div>
+    <label for="f-msg">About your project<textarea id="f-msg" name="message" required placeholder="What do you need, and when?"></textarea></label>
+    <button class="btn p" type="submit">Send message</button>
+    <p id="sent" role="status"></p>
+    <p class="note">This form is a preview. It starts sending messages once the site is connected to your email.</p>
+   </form>
+  </div>
+ </div>
+</section>
+
+<section class="band end">
+ <svg viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true"><path d="M0 220 Q 720 -60 1440 220 Z" fill="#F05C69"/></svg>
+ <div class="wrap" style="padding-bottom:clamp(40px,6vw,90px)">
+  <h2>Every community has a story <em>worth telling.</em></h2>
+  <a class="btn c" href="#involve">Get involved</a>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <img src="img/logo-onpurple.png" alt="Kowkab Media Initiative">
+  <nav aria-label="Footer"><a href="index.html">Studio</a><a href="#programs">Programs</a><a href="#training">Training</a><a href="#impact">Impact</a><a href="#involve">Get involved</a><a href="#contact">Contact</a></nav>
+  <p class="fct" id="fct"></p>
+  <p>© <span id="yr"></span> Kowkab Media Initiative. All rights reserved.</p>
+ </div>
+</footer>
+
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+<script>
+{
+const S=(bg,inner,label)=>`<svg viewBox="0 0 440 300" preserveAspectRatio="xMidYMid slice" role="img" aria-label="${label}"><rect width="440" height="300" fill="${bg}"/>${inner}</svg>`;
+const svc=[
+ {t:'Video production',s:'Promotional videos, adverts, event coverage and reels, edited with clean cuts, colour and sound.',a:S('#6F236D','<circle cx="370" cy="40" r="120" fill="#7F2C7D"/><rect x="110" y="95" width="170" height="110" rx="16" fill="#2B0B2A"/><path d="M280 130 l60 -28 v96 l-60 -28z" fill="#F05C69"/><circle cx="150" cy="75" r="30" fill="#F05C69"/><circle cx="225" cy="80" r="24" fill="#F05C69"/><circle cx="150" cy="75" r="11" fill="#2B0B2A"/><circle cx="225" cy="80" r="9" fill="#2B0B2A"/><circle cx="135" cy="180" r="8" fill="#F05C69"/><rect x="60" y="240" width="320" height="14" rx="7" fill="#4A1449"/><rect x="60" y="240" width="190" height="14" rx="7" fill="#FFB3BA"/>','Illustration of a video camera above an editing timeline')},
+ {t:'Posters and design',s:'Posters, flyers, banners and social graphics that catch the eye and carry your message.',a:S('#FFE3E6','<rect x="120" y="30" width="200" height="250" rx="10" fill="#6F236D" transform="rotate(-6 220 155)"/><rect x="140" y="40" width="180" height="240" rx="10" fill="#fff"/><rect x="155" y="58" width="150" height="120" rx="8" fill="#F05C69"/><circle cx="230" cy="118" r="34" fill="#FFD0D5"/><path d="M230 96 l7 15 16 2 -12 11 3 16 -14 -8 -14 8 3 -16 -12 -11 16 -2z" fill="#6F236D"/><rect x="155" y="195" width="120" height="14" rx="7" fill="#6F236D"/><rect x="155" y="220" width="150" height="9" rx="4.5" fill="#E4D2E2"/><rect x="155" y="238" width="100" height="9" rx="4.5" fill="#E4D2E2"/>','Illustration of a designed poster with a star')},
+ {t:'Social media management',s:'Strategy, content calendars, posting and community care that grow your audience month after month.',a:S('#F05C69','<rect x="160" y="30" width="120" height="240" rx="20" fill="#2B0B2A"/><rect x="170" y="44" width="100" height="212" rx="12" fill="#fff"/><rect x="178" y="56" width="84" height="84" rx="8" fill="#6F236D"/><rect x="178" y="150" width="84" height="8" rx="4" fill="#E4D2E2"/><rect x="178" y="166" width="60" height="8" rx="4" fill="#E4D2E2"/><g fill="#fff"><rect x="40" y="70" width="100" height="40" rx="20"/><rect x="300" y="150" width="104" height="40" rx="20"/><rect x="60" y="190" width="84" height="40" rx="20"/></g><g fill="#F05C69"><circle cx="62" cy="90" r="9"/><circle cx="322" cy="170" r="9"/><circle cx="82" cy="210" r="9"/></g><g fill="#E4D2E2"><rect x="78" y="85" width="48" height="10" rx="5"/><rect x="338" y="165" width="52" height="10" rx="5"/><rect x="98" y="205" width="36" height="10" rx="5"/></g>','Illustration of a phone surrounded by notifications')},
+ {t:'Photography',s:'Corporate, event, product and portrait photography with careful, professional editing.',a:S('#3A0E38','<circle cx="80" cy="260" r="140" fill="#4A1449"/><rect x="110" y="90" width="220" height="150" rx="22" fill="#F05C69"/><rect x="170" y="70" width="80" height="34" rx="10" fill="#F05C69"/><circle cx="220" cy="165" r="54" fill="#2B0B2A"/><circle cx="220" cy="165" r="38" fill="#6F236D"/><circle cx="220" cy="165" r="20" fill="#1A0419"/><circle cx="208" cy="152" r="7" fill="#fff" opacity=".5"/><rect x="290" y="108" width="24" height="12" rx="4" fill="#FFD9DD"/>','Illustration of a photo camera')},
+ {t:'Documentary',s:'Research-led documentaries and impact stories, told with depth, care and purpose.',a:S('#FFD0D5','<circle cx="360" cy="70" r="100" fill="#FFE3E6"/><rect x="190" y="50" width="60" height="120" rx="30" fill="#6F236D"/><path d="M160 135 a60 60 0 0 0 120 0" fill="none" stroke="#6F236D" stroke-width="12" stroke-linecap="round"/><path d="M220 195 v45 M185 245 h70" stroke="#6F236D" stroke-width="12" stroke-linecap="round"/><g stroke="#F05C69" stroke-width="10" stroke-linecap="round"><path d="M80 120 v60"/><path d="M110 100 v100"/><path d="M330 100 v100"/><path d="M360 120 v60"/></g>','Illustration of an interview microphone with sound waves')},
+ {t:'Film making',s:'From script to screen: short films, branded films and creative productions with a full crew.',a:S('#6F236D','<rect x="110" y="120" width="220" height="140" rx="12" fill="#2B0B2A"/><g transform="rotate(-14 110 120)"><rect x="110" y="80" width="220" height="40" rx="8" fill="#F05C69"/><g fill="#2B0B2A"><path d="M140 80 l30 0 -20 40 -30 0z"/><path d="M200 80 l30 0 -20 40 -30 0z"/><path d="M260 80 l30 0 -20 40 -30 0z"/></g></g><rect x="110" y="120" width="220" height="30" fill="#F05C69"/><g fill="#2B0B2A"><path d="M140 120 l30 0 -20 30 -30 0z"/><path d="M200 120 l30 0 -20 30 -30 0z"/><path d="M260 120 l30 0 -20 30 -30 0z"/></g><rect x="135" y="175" width="120" height="10" rx="5" fill="#FFB3BA"/><rect x="135" y="200" width="80" height="10" rx="5" fill="#8F3A8D"/><rect x="135" y="225" width="100" height="10" rx="5" fill="#8F3A8D"/>','Illustration of a film clapperboard')}
+];
+const G=id=>document.getElementById(id)||{style:{setProperty(){}},classList:{add(){}},set innerHTML(v){},set textContent(v){},set hidden(v){}};
+const esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const url=x=>{x=String(x||'');return /^(https:\/\/|\/|img\/)/.test(x)&&!/["'<>\s]/.test(x)?x.replace(/^\//,''):''};
+const tk=['Video production','Posters','Social media','Photography','Documentary','Film making'];
+G('tick').innerHTML=[...tk,...tk,...tk,...tk].map(x=>`<span>${x}</span>`).join('');
+const steps=[['Brief','We learn your goals, your audience and the message you want to share.'],['Plan','Concept, script, schedule and budget, agreed together.'],['Create','We shoot, design and produce with care.'],['Review','You see the first version and share your feedback.'],['Deliver','Final files in every format you need, ready to post.']];
+const drawSteps=st=>G('steps').innerHTML=st.map((s,k)=>`<div class="step"><h3>${s[0]}</h3><p>${s[1]}</p><span class="n">${k+1}</span></div>`).join('');drawSteps(steps);
+const why=[['One team, every service','Video, design, social media and film together, so your brand stays consistent.'],['Story first','We start with what you want people to feel and do.'],['Professional quality','Skilled crew, modern equipment and careful post-production.'],['On time, on brief','Clear timelines and regular updates from start to finish.']];
+const drawWhy=w2=>G('why').innerHTML=w2.map(w=>`<div><h3>${w[0]}</h3><p>${w[1]}</p></div>`).join('');
+drawWhy(why);
+G('yr').textContent=new Date().getFullYear();
+function render(c){
+ c=c||{};
+ const hb=url(c.hero_image);const ht=G('htop');if(hb){ht.style.setProperty('--hb',`url("${hb}")`);ht.classList.add('bg')}
+ if(c.headline)G('h1').innerHTML=esc(c.headline)+(c.headline_accent?` <em>${esc(c.headline_accent)}</em>`:'');
+ const sv=(c.services&&c.services.length?c.services:svc.map(x=>({title:x.t,text:x.s})));
+ G('svcs').innerHTML=sv.map((x,k)=>{const im=url(x.image);const art=im?`<img src="${esc(im)}" alt="${esc(x.title)}">`:(svc[k]?svc[k].a:'');return `<article class="svc"><div class="art">${art}</div><h3>${esc(x.title)}</h3><p>${esc(x.text)}</p></article>`}).join('');
+ const pk=c.packages||[];
+ G('pk').innerHTML=pk.map(p=>`<div class="pkg${p.highlight?' hot':''}"><h3>${esc(p.name)}</h3><p class="for">${esc(p.for)}</p><p class="pr">${esc(p.price||'Price on request')}</p><ul>${(p.features||[]).map(x=>`<li>${esc(typeof x==='string'?x:x.item)}</li>`).join('')}</ul><a class="btn ${p.highlight?'':'p'}" href="#contact">Get a quote</a></div>`).join('');
+ if(c.statement)G('stmt').textContent=c.statement;
+ if(c.steps&&c.steps.length)drawSteps(c.steps.map(x=>[esc(x.title),esc(x.text)]));
+ if(c.why&&c.why.length)drawWhy(c.why.map(x=>[esc(x.title),esc(x.text)]));
+ const ini=c.initiative||{};
+ if(ini.headline)G('iniH1').innerHTML=esc(ini.headline)+(ini.headline_accent?` <em>${esc(ini.headline_accent)}</em>`:'');
+ if(ini.intro)G('iniIntro').textContent=ini.intro;
+ if(ini.mission)G('iniMission').textContent=ini.mission;
+ const ib=url(ini.hero_image);if(ib){const h=G('iniTop');h.style.setProperty('--hb',`url("${ib}")`);h.classList.add('bg')}
+ const pc=['#6F236D','#F05C69','#FFE3E6','#3A0E38'];
+ G('iniProg').innerHTML=(ini.programs||[]).map((p,k)=>{const im=url(p.image);return `<article class="svc"><div class="art" style="background:${pc[k%4]}">${im?`<img src="${esc(im)}" alt="${esc(p.title)}">`:`<span class="pnum">${String(k+1).padStart(2,'0')}</span>`}</div><h3>${esc(p.title)}</h3><p>${esc(p.text)}</p></article>`}).join('');
+ G('iniImpact').innerHTML=(ini.impact||[]).map(x=>`<div class="imp"><b>${esc(x.number)}</b><span>${esc(x.label)}</span></div>`).join('');
+ G('iniInv').innerHTML=(ini.involve||[]).map(x=>`<div><h3>${esc(x.title)}</h3><p>${esc(x.text)}</p></div>`).join('');
+ const tm=c.team||[];
+ const pal=['#6F236D','#F05C69','#FFB3BA','#C98BC6','#F05C69','#6F236D'];
+ G('teamList').innerHTML=tm.map((m,k)=>{const im=url(m.photo)||'img/team-placeholder.svg';const em=String(m.email||'');const ok=/^[^\s@<>"']+@[^\s@<>"']+$/.test(em);return `<div class="member"><div class="pic"><div class="sq" style="background:${pal[k%pal.length]}"></div><img src="${esc(im)}" alt="${esc(m.name)}" loading="lazy"></div><h3>${esc(m.name)}</h3><p class="role">${esc(m.role)}</p>${ok?`<a href="mailto:${esc(em)}">${esc(em)}</a>`:''}</div>`}).join('');
+ const tr=c.training||{};
+ if(tr.intro)G('trIntro').textContent=tr.intro;
+ G('courses').innerHTML=(tr.courses||[]).map(x=>`<div class="course">${x.meta?`<p class="meta">${esc(x.meta)}</p>`:''}<h3>${esc(x.title)}</h3><p>${esc(x.text)}</p></div>`).join('');
+ G('trWho').innerHTML=(tr.audience||[]).map(x=>`<span>${esc(typeof x==='string'?x:x.item)}</span>`).join('');
+ const tn=G('teamNote');tn.textContent=c.team_note||'';tn.hidden=!c.team_note;
+ const ct=c.contact||{};
+ const I={wa:'<path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .8a5 5 0 0 1-2.7-2.7l.8-1-1-2z" fill="currentColor" stroke="none"/>',em:'<rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 6.5 12 13l8.5-6.5"/>',loc:'<path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>',soc:'<circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="6" r="2.5"/><circle cx="18" cy="18" r="2.5"/><path d="m8.2 10.8 7.6-3.6M8.2 13.2l7.6 3.6"/>',ig:'<rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none"/>',tt:'<path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5"/><path d="M14 3c.4 2.6 2.2 4.3 5 4.6"/>',li:'<rect x="3.5" y="3.5" width="17" height="17" rx="3"/><path d="M8 10.5V17M8 7.3v.2M12 17v-6.5M12 13.5c0-1.8 1-3 2.5-3s2.3 1 2.3 3V17"/>',fb:'<path d="M14.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4a20 20 0 0 0-2.4-.1c-2.3 0-3.9 1.4-3.9 4v2.2H8.8v3h2.6V21"/>'};
+ const ic=(k)=>`<svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">${I[k]}</svg>`;
+ const row=(k,l,v,blank,href)=>`<div class="r">${'<span class="ib">'+ic(k)+'</span>'}<div><b>${l}</b>${v?(href?`<a class="v" href="${esc(href)}"${/^https/.test(href)?' target="_blank" rel="noopener"':''}>${esc(v)}</a>`:`<span class="v">${esc(v)}</span>`):`<span>${blank}</span>`}</div></div>`;
+ const ph=String(ct.phone||''),dg=ph.replace(/\D/g,''),wa=dg?'https://wa.me/'+(dg.startsWith('0')?'252'+dg.slice(1):dg):'';
+ const em=String(ct.email||''),emOk=/^[^\s@<>"']+@[^\s@<>"']+$/.test(em);
+ const so=[['ig','Instagram',url(ct.instagram)],['tt','TikTok',url(ct.tiktok)],['fb','Facebook',url(ct.facebook)],['li','LinkedIn',url(ct.linkedin)]];
+ const soc=(cls)=>so.map(([k,n,h])=>h?`<a class="${cls}" href="${esc(h)}" target="_blank" rel="noopener" aria-label="${n}">${ic(k)}</a>`:`<span class="${cls} off" title="${n} link coming soon" aria-label="${n} (coming soon)">${ic(k)}</span>`).join('');
+ G('info').innerHTML=row('wa','WhatsApp / Phone',ph,'Phone number to be added',wa)+row('em','Email',em,'Email address to be added',emOk?'mailto:'+em:'')+`<div class="r"><span class="ib">${ic('soc')}</span><div><b>Social media</b><span class="socs">${soc('sb')}</span></div></div>`+row('loc','Location',ct.location,'City and country to be added');
+ const fc=G('fct');if(fc){fc.innerHTML=[emOk?`<a href="mailto:${esc(em)}">${ic('em')}${esc(em)}</a>`:'',wa?`<a href="${esc(wa)}" target="_blank" rel="noopener">${ic('wa')}${esc(ph)}</a>`:'',ct.location?`<span>${ic('loc')}${esc(ct.location)}</span>`:''].filter(Boolean).join('')+`<span class="fso">${soc('fs')}</span>`;}
+}
+fetch('content/site.json',{cache:'no-store'}).then(r=>r.ok?r.json():null).then(render).catch(()=>render(null));
+
+
+const nav=G('nav'),menu=G('menu');
+menu.addEventListener('click',()=>{const o=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(o))});
+nav.addEventListener('click',e=>{if(e.target.closest('a')){nav.classList.remove('open');menu.setAttribute('aria-expanded','false')}});
+
+const form=G('form'),sent=G('sent');
+form.addEventListener('submit',e=>{
+ e.preventDefault();
+ const nm=G('f-name').value.trim(),em=G('f-email').value.trim(),ms=G('f-msg').value.trim();
+ sent.style.display='block';
+ if(!nm||!em||!ms){sent.textContent='Please add your name, email and a short note about your project.';return}
+ sent.textContent='Thanks, '+nm+'. This preview form is not connected to an inbox yet, so your message was not sent.';
+});
+}
+</script>
+</body>
+</html>
