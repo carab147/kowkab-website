@@ -4,3 +4,6 @@ Static site. Edit content at `/admin` (Decap CMS) after deploying on Netlify wit
 Content lives in `content/site.json`; uploaded pictures go to `img/uploads/`.
 ok
 done
+
+## Admin panel
+Edit content at https://kowkabmedia.com/admin (sign in with GitHub).
