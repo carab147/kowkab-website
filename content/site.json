@@ -1,7 +1,8 @@
 {
   "headline": "We turn ideas into stories",
   "headline_accent": "that shine.",
-  "hero_image": "",
+  "hero_image": "/img/uploads/untitled-1-01.jpg",
+  "statement": "At Kowkab, we believe great media is more than pretty pictures. It’s about finding the right message, building emotion, and turning ideas into a story worth sharing.",
   "services": [
     {
       "title": "Video production",
@@ -32,6 +33,152 @@
       "title": "Film making",
       "text": "From script to screen: short films, branded films and creative productions with a full crew.",
       "image": ""
+    }
+  ],
+  "initiative": {
+    "headline": "Media that builds",
+    "headline_accent": "communities.",
+    "hero_image": "",
+    "intro": "Kowkab Media Initiative is the non-profit side of Kowkab. We train young creatives, tell community stories and help local organisations be seen and heard.",
+    "mission": "To give young people in Puntland and across Somalia the skills, tools and platform to tell their own stories, and to use media for education, peace and development.",
+    "programs": [
+      {
+        "title": "Training academy",
+        "text": "Hands-on courses in video, photography, design and social media for students and young creatives.",
+        "image": ""
+      },
+      {
+        "title": "Community stories",
+        "text": "Short documentaries and photo stories that put local voices, culture and change on screen.",
+        "image": ""
+      },
+      {
+        "title": "Media for good",
+        "text": "Discounted or free media support for schools, local NGOs and community projects.",
+        "image": ""
+      },
+      {
+        "title": "Youth media lab",
+        "text": "Mentoring, equipment access and a space for young people to create and share their work.",
+        "image": ""
+      }
+    ],
+    "impact": [
+      {
+        "number": "—",
+        "label": "Young people trained"
+      },
+      {
+        "number": "—",
+        "label": "Community stories told"
+      },
+      {
+        "number": "—",
+        "label": "Partner organisations"
+      },
+      {
+        "number": "—",
+        "label": "Workshops held"
+      }
+    ],
+    "involve": [
+      {
+        "title": "Partner with us",
+        "text": "NGOs, schools and businesses can co-host trainings or commission community media."
+      },
+      {
+        "title": "Sponsor a student",
+        "text": "Cover a young person’s training place and equipment."
+      },
+      {
+        "title": "Volunteer your skills",
+        "text": "Filmmakers, designers and marketers can mentor or teach a session."
+      },
+      {
+        "title": "Donate equipment",
+        "text": "Cameras, laptops, microphones and lights help more students learn."
+      }
+    ]
+  },
+  "training": {
+    "intro": "Our training department shares what we do every day. Practical, hands-on courses for young creatives, students and teams who want to tell better stories with a camera, a phone or a design tool.",
+    "courses": [
+      {
+        "title": "Video production and editing",
+        "text": "Plan, shoot and edit a short video from start to finish, including sound and colour.",
+        "meta": "Hands-on course"
+      },
+      {
+        "title": "Mobile filmmaking",
+        "text": "Make professional-looking videos and reels with just your phone.",
+        "meta": "Workshop"
+      },
+      {
+        "title": "Photography",
+        "text": "Camera basics, light, composition and editing for portraits, events and products.",
+        "meta": "Hands-on course"
+      },
+      {
+        "title": "Graphic and poster design",
+        "text": "Design posters and social media graphics that look clean and on-brand.",
+        "meta": "Hands-on course"
+      },
+      {
+        "title": "Social media management",
+        "text": "Content planning, posting, growing an audience and reading your results.",
+        "meta": "Workshop"
+      },
+      {
+        "title": "Documentary storytelling",
+        "text": "Research, interviews and structure for telling real stories on film.",
+        "meta": "Mentorship"
+      }
+    ],
+    "audience": [
+      "Students and young creatives",
+      "NGO and company media teams",
+      "Content creators",
+      "Anyone starting in media"
+    ]
+  },
+  "steps": [
+    {
+      "title": "Brief",
+      "text": "We learn your goals, your audience and the message you want to share."
+    },
+    {
+      "title": "Plan",
+      "text": "Concept, script, schedule and budget, agreed together."
+    },
+    {
+      "title": "Create",
+      "text": "We shoot, design and produce with care."
+    },
+    {
+      "title": "Review",
+      "text": "You see the first version and share your feedback."
+    },
+    {
+      "title": "Deliver",
+      "text": "Final files in every format you need, ready to post."
+    }
+  ],
+  "why": [
+    {
+      "title": "One team, every service",
+      "text": "Video, design, social media and film together, so your brand stays consistent."
+    },
+    {
+      "title": "Story first",
+      "text": "We start with what you want people to feel and do."
+    },
+    {
+      "title": "Professional quality",
+      "text": "Skilled crew, modern equipment and careful post-production."
+    },
+    {
+      "title": "On time, on brief",
+      "text": "Clear timelines and regular updates from start to finish."
     }
   ],
   "packages": [
@@ -113,6 +260,7 @@
       "email": ""
     }
   ],
+  "team_note": "Sample team profiles shown. Names and photos will be updated soon.",
   "contact": {
     "phone": "0907449843",
     "email": "info@kowkabmedia.com",
@@ -122,153 +270,5 @@
     "tiktok": "https://www.tiktok.com/@kowkab_media_initiative",
     "facebook": "https://www.facebook.com/kowkabmediainitiative",
     "linkedin": "https://www.linkedin.com/company/110837998/"
-  },
-  "training": {
-    "intro": "Our training department shares what we do every day. Practical, hands-on courses for young creatives, students and teams who want to tell better stories with a camera, a phone or a design tool.",
-    "courses": [
-      {
-        "title": "Video production and editing",
-        "text": "Plan, shoot and edit a short video from start to finish, including sound and colour.",
-        "meta": "Hands-on course"
-      },
-      {
-        "title": "Mobile filmmaking",
-        "text": "Make professional-looking videos and reels with just your phone.",
-        "meta": "Workshop"
-      },
-      {
-        "title": "Photography",
-        "text": "Camera basics, light, composition and editing for portraits, events and products.",
-        "meta": "Hands-on course"
-      },
-      {
-        "title": "Graphic and poster design",
-        "text": "Design posters and social media graphics that look clean and on-brand.",
-        "meta": "Hands-on course"
-      },
-      {
-        "title": "Social media management",
-        "text": "Content planning, posting, growing an audience and reading your results.",
-        "meta": "Workshop"
-      },
-      {
-        "title": "Documentary storytelling",
-        "text": "Research, interviews and structure for telling real stories on film.",
-        "meta": "Mentorship"
-      }
-    ],
-    "audience": [
-      "Students and young creatives",
-      "NGO and company media teams",
-      "Content creators",
-      "Anyone starting in media"
-    ]
-  },
-  "team_note": "Sample team profiles shown. Names and photos will be updated soon.",
-  "statement": "At Kowkab, we believe great media is more than pretty pictures. It’s about finding the right message, building emotion, and turning ideas into a story worth sharing.",
-  "steps": [
-    {
-      "title": "Brief",
-      "text": "We learn your goals, your audience and the message you want to share."
-    },
-    {
-      "title": "Plan",
-      "text": "Concept, script, schedule and budget, agreed together."
-    },
-    {
-      "title": "Create",
-      "text": "We shoot, design and produce with care."
-    },
-    {
-      "title": "Review",
-      "text": "You see the first version and share your feedback."
-    },
-    {
-      "title": "Deliver",
-      "text": "Final files in every format you need, ready to post."
-    }
-  ],
-  "why": [
-    {
-      "title": "One team, every service",
-      "text": "Video, design, social media and film together, so your brand stays consistent."
-    },
-    {
-      "title": "Story first",
-      "text": "We start with what you want people to feel and do."
-    },
-    {
-      "title": "Professional quality",
-      "text": "Skilled crew, modern equipment and careful post-production."
-    },
-    {
-      "title": "On time, on brief",
-      "text": "Clear timelines and regular updates from start to finish."
-    }
-  ],
-  "initiative": {
-    "headline": "Media that builds",
-    "headline_accent": "communities.",
-    "hero_image": "",
-    "intro": "Kowkab Media Initiative is the non-profit side of Kowkab. We train young creatives, tell community stories and help local organisations be seen and heard.",
-    "mission": "To give young people in Puntland and across Somalia the skills, tools and platform to tell their own stories, and to use media for education, peace and development.",
-    "programs": [
-      {
-        "title": "Training academy",
-        "text": "Hands-on courses in video, photography, design and social media for students and young creatives.",
-        "image": ""
-      },
-      {
-        "title": "Community stories",
-        "text": "Short documentaries and photo stories that put local voices, culture and change on screen.",
-        "image": ""
-      },
-      {
-        "title": "Media for good",
-        "text": "Discounted or free media support for schools, local NGOs and community projects.",
-        "image": ""
-      },
-      {
-        "title": "Youth media lab",
-        "text": "Mentoring, equipment access and a space for young people to create and share their work.",
-        "image": ""
-      }
-    ],
-    "impact": [
-      {
-        "number": "—",
-        "label": "Young people trained"
-      },
-      {
-        "number": "—",
-        "label": "Community stories told"
-      },
-      {
-        "number": "—",
-        "label": "Partner organisations"
-      },
-      {
-        "number": "—",
-        "label": "Workshops held"
-      }
-    ],
-    "involve": [
-      {
-        "title": "Partner with us",
-        "text": "NGOs, schools and businesses can co-host trainings or commission community media."
-      },
-      {
-        "title": "Sponsor a student",
-        "text": "Cover a young person’s training place and equipment."
-      },
-      {
-        "title": "Volunteer your skills",
-        "text": "Filmmakers, designers and marketers can mentor or teach a session."
-      },
-      {
-        "title": "Donate equipment",
-        "text": "Cameras, laptops, microphones and lights help more students learn."
-      }
-    ]
   }
 }
