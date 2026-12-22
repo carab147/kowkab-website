@@ -271,5 +271,11 @@
     "facebook": "https://www.facebook.com/kowkabmediainitiative",
     "linkedin": "https://www.linkedin.com/company/110837998/"
   },
-  "clients": []
+  "clients": [
+    {
+      "name": "INBĀT Agrovate",
+      "logo": "img/uploads/client-inbat-agrovate.png",
+      "link": ""
+    }
+  ]
 }
