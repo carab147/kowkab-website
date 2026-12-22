@@ -84,6 +84,14 @@ collections:
             fields:
               - {label: "Title", name: "title", widget: "string"}
               - {label: "Description", name: "text", widget: "text"}
+          - label: "Clients (logos)"
+            name: "clients"
+            widget: "list"
+            summary: "{{fields.name}}"
+            fields:
+              - {label: "Client name", name: "name", widget: "string"}
+              - {label: "Logo (PNG with transparent background works best)", name: "logo", widget: "image", required: false}
+              - {label: "Website link (optional, https://...)", name: "link", widget: "string", required: false}
           - label: "Packages"
             name: "packages"
             widget: "list"

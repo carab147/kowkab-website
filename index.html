@@ -186,6 +186,12 @@ textarea{min-height:140px;resize:vertical}
 .imp b{display:block;font-size:clamp(36px,5vw,56px);font-weight:800;color:var(--coral);line-height:1.1}
 .imp span{font-weight:600;color:var(--mute)}
 .navx{color:var(--coral)!important}
+.logos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:18px;margin-top:48px}
+.logo-c{background:#fff;border:1px solid var(--line);border-radius:20px;height:110px;display:grid;place-items:center;padding:18px;text-decoration:none;transition:transform .2s}
+a.logo-c:hover{transform:translateY(-3px)}
+.logo-c img{max-width:100%;max-height:70px;object-fit:contain;filter:grayscale(1);opacity:.8;transition:filter .2s,opacity .2s}
+.logo-c:hover img{filter:none;opacity:1}
+.logo-c span{font-weight:700;color:#6F236D;text-align:center}
 /* final cta + footer */
 .end{background:var(--purple);color:#fff;text-align:center;position:relative;overflow:hidden}
 .end h2{color:#fff;font-size:clamp(36px,6vw,80px);font-weight:500;max-width:14ch;margin:0 auto 32px}
@@ -295,6 +301,14 @@ footer p{font-size:14px;width:100%;border-top:1px solid rgba(255,255,255,.12);pa
  </div>
 </section>
 
+<section class="band" id="clients" hidden>
+ <div class="wrap">
+  <p class="lbl">Our clients</p>
+  <h2>Brands that <em>trust us</em></h2>
+  <div class="logos" id="clientList"></div>
+ </div>
+</section>
+
 <section class="band" id="packages" style="background:var(--soft)">
  <div class="wrap">
   <p class="lbl">Packages</p>
@@ -398,6 +412,8 @@ function render(c){
  G('iniProg').innerHTML=(ini.programs||[]).map((p,k)=>{const im=url(p.image);return `<article class="svc"><div class="art" style="background:${pc[k%4]}">${im?`<img src="${esc(im)}" alt="${esc(p.title)}">`:`<span class="pnum">${String(k+1).padStart(2,'0')}</span>`}</div><h3>${esc(p.title)}</h3><p>${esc(p.text)}</p></article>`}).join('');
  G('iniImpact').innerHTML=(ini.impact||[]).map(x=>`<div class="imp"><b>${esc(x.number)}</b><span>${esc(x.label)}</span></div>`).join('');
  G('iniInv').innerHTML=(ini.involve||[]).map(x=>`<div><h3>${esc(x.title)}</h3><p>${esc(x.text)}</p></div>`).join('');
+ const cl=(c.clients||[]).filter(x=>x&&(x.name||x.logo));
+ if(cl.length){const cs=G('clients');cs.hidden=false;G('clientList').innerHTML=cl.map(x=>{const lg=url(x.logo),h=url(x.link);const inner=lg?`<img src="${esc(lg)}" alt="${esc(x.name||'Client logo')}" loading="lazy">`:`<span>${esc(x.name)}</span>`;return h&&/^https/.test(h)?`<a class="logo-c" href="${esc(h)}" target="_blank" rel="noopener">${inner}</a>`:`<div class="logo-c">${inner}</div>`}).join('')}
  const tm=c.team||[];
  const pal=['#6F236D','#F05C69','#FFB3BA','#C98BC6','#F05C69','#6F236D'];
  G('teamList').innerHTML=tm.map((m,k)=>{const im=url(m.photo)||'img/team-placeholder.svg';const em=String(m.email||'');const ok=/^[^\s@<>"']+@[^\s@<>"']+$/.test(em);return `<div class="member"><div class="pic"><div class="sq" style="background:${pal[k%pal.length]}"></div><img src="${esc(im)}" alt="${esc(m.name)}" loading="lazy"></div><h3>${esc(m.name)}</h3><p class="role">${esc(m.role)}</p>${ok?`<a href="mailto:${esc(em)}">${esc(em)}</a>`:''}</div>`}).join('');
