@@ -1,0 +1,54 @@
+:root{color-scheme:light dark;--coral:#F05C69;--purple:#6F236D;
+--bg:light-dark(#FDF3F4,#1A0819);--card:light-dark(#fff,#2A0F28);--soft:light-dark(#F8E4E7,#240C22);
+--ink:light-dark(#1F0B1E,#FBEAF8);--mute:light-dark(#5E475C,#D7C0D4);--acc:light-dark(#6F236D,#FFB3BA);--line:light-dark(#EBD3D8,#43203F)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.7 Montserrat,Arial,sans-serif}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--acc)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--coral);outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:9;background:var(--card);padding:10px}
+.wrap{max-width:1160px;margin-inline:auto;padding-inline:max(4vw,16px)}
+header{padding:12px max(2vw,12px)}
+.pill{max-width:1160px;margin:auto;background:light-dark(#fff,#F7E9F5);border-radius:28px;box-shadow:0 8px 30px rgba(111,35,109,.1);display:flex;align-items:center;justify-content:space-between;gap:4px 12px;padding:10px 16px 10px 22px;flex-wrap:wrap}
+.logo img{height:44px;width:auto}
+.pill nav{display:flex;flex-wrap:wrap}
+.pill nav a{padding:10px 12px;border-radius:999px;text-decoration:none;color:#5E475C;font-weight:600;font-size:15px}
+.pill nav a:hover,.pill nav a[aria-current]{color:#6F236D;background:#F8E4E7}
+@media(max-width:600px){.pill{justify-content:center;padding-inline:8px}.pill nav a{padding:10px 9px;font-size:14px}}
+h1,h2,h3{line-height:1.2;text-wrap:balance}
+h1{font-size:clamp(30px,5vw,48px);font-weight:600;letter-spacing:-.5px;margin:0}
+em{font-family:'Playfair Display',Georgia,serif;font-weight:700}
+h1 em{color:var(--acc)}
+.top{padding-block:clamp(36px,6vw,72px) clamp(28px,4vw,48px);max-width:820px}
+.top p{color:var(--mute);font-size:19px;margin:16px 0 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:36px 28px}
+.list{padding-bottom:72px}
+.card a{text-decoration:none;color:var(--ink)}
+.card a:hover h2{color:var(--acc);text-decoration:underline}
+.card img{border-radius:20px;aspect-ratio:1200/630;object-fit:cover;width:100%}
+.card h2{font-size:21px;font-weight:700;margin:16px 0 8px}
+.card p{margin:0 0 8px;color:var(--mute);font-size:16px;line-height:1.55}
+.meta,.card .meta{font-size:14px;color:var(--mute)}
+.post{max-width:752px;margin:auto;padding:clamp(24px,5vw,56px) 16px 56px}
+.post>.meta{margin:0 0 14px}.post h1+.meta{margin-top:14px}
+.cover{border-radius:24px;width:100%;margin:28px 0}
+.text h2{font-size:26px;margin:44px 0 12px}
+.text p,.text ul,.text ol{margin:0 0 18px}
+.text li{margin-bottom:8px}.text ul,.text ol{padding-left:24px}
+.text blockquote{margin:0 0 18px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px 22px}
+.text blockquote>:last-child{margin-bottom:0}
+.text code{background:var(--soft);padding:2px 6px;border-radius:6px;font-size:.9em;overflow-wrap:anywhere}
+.tbl{overflow-x:auto;margin:0 0 22px;border:1px solid var(--line);border-radius:16px;background:var(--card)}
+table{border-collapse:collapse;width:100%;font-size:15px;line-height:1.5}
+th,td{text-align:left;vertical-align:top;padding:12px 16px;min-width:110px}
+th{background:var(--soft)}tr+tr td,tbody tr td{border-top:1px solid var(--line)}
+.share{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}
+.share span{font-weight:700;margin-right:6px}
+.btn{font:600 15px Montserrat,Arial,sans-serif;min-height:46px;padding:0 20px;display:inline-flex;align-items:center;border-radius:999px;border:2px solid var(--acc);color:var(--acc);background:none;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--soft)}
+.more{padding-block:0 72px}.more .h{font-size:26px;margin:0 0 24px}
+footer{background:#2A0A28;color:#E3C6E0;padding-block:36px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 28px;justify-content:space-between;align-items:center}
+footer img{height:52px;width:auto}footer p{margin:0;font-size:14px}
+footer nav{display:flex;flex-wrap:wrap;gap:4px 20px}footer nav a{color:#fff;padding:8px 0;font-size:15px}
+@media(max-width:600px){table{font-size:14px}th,td{padding:10px;min-width:84px}}

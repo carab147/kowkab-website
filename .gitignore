@@ -1,2 +1,3 @@
 *.zip
 .netlify/
+node_modules/
