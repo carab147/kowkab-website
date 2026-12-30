@@ -155,6 +155,12 @@ ${urls.map(([u, d]) => `<url><loc>${SITE}${u}</loc>${d ? `<lastmod>${iso(d)}</la
 </urlset>
 `);
 out('robots.txt', `User-agent: *\nDisallow: /admin/\nDisallow: /api/\n\nSitemap: ${SITE}/sitemap.xml\n`);
+// Google checks the home page for the account tag, so keep it in step with the setting on the two hand-made pages.
+for (const f of ['index.html', 'initiative.html']) {
+  const html = readFileSync(join(ROOT, f), 'utf8').replace(/<meta name="google-adsense-account"[^>]*>\n/g, '');
+  out(f, pub ? html.replace('</head>', `<meta name="google-adsense-account" content="ca-${pub}">\n</head>`) : html);
+}
+
 if (pub) out('ads.txt', `google.com, ${pub}, DIRECT, f08c47fec0942fa0\n`);
 else if (existsSync(join(ROOT, 'ads.txt'))) rmSync(join(ROOT, 'ads.txt'));
 

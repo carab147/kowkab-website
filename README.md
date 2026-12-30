@@ -14,4 +14,4 @@ Add or edit articles in the admin panel under "Blog articles". When a change rea
 To build by hand: `npm ci --prefix tools && npm run build --prefix tools`.
 Do not edit `blog/`, `about/`, `contact/`, `privacy/`, `404.html`, `sitemap.xml`, `robots.txt` or `ads.txt`. The build overwrites them.
 
-Google ads: put the AdSense publisher ID in the admin panel under "Blog settings". That adds the ad code to the English articles and creates `ads.txt`.
+Google ads: put the AdSense publisher ID in the admin panel under "Blog settings". That adds the ad code to the English articles, puts the account tag on every page including the home page, and creates `ads.txt`.
