@@ -12,6 +12,36 @@ media_folder: "img/uploads"
 public_folder: "/img/uploads"
 
 collections:
+  - name: "blog"
+    label: "Blog articles"
+    label_singular: "article"
+    folder: "content/blog"
+    create: true
+    slug: "{{slug}}"
+    extension: "md"
+    format: "frontmatter"
+    sortable_fields: ["date", "title"]
+    editor: {preview: false}
+    fields:
+      - {label: "Title", name: "title", widget: "string"}
+      - {label: "Short description", name: "description", widget: "text", hint: "One or two sentences. Google and WhatsApp show this under the title."}
+      - {label: "Date", name: "date", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD"}
+      - {label: "Last updated (optional)", name: "updated", widget: "datetime", date_format: "YYYY-MM-DD", time_format: false, format: "YYYY-MM-DD", required: false, default: ""}
+      - {label: "Topic", name: "category", widget: "select", options: ["Free learning", "Volunteering", "Opportunities", "Work skills", "Media skills"]}
+      - {label: "Language", name: "lang", widget: "select", options: [{label: "English", value: "en"}, {label: "Somali (no Google ads)", value: "so"}], default: "en", hint: "Google ads do not support Somali, so ads are left out of Somali articles."}
+      - {label: "Cover picture (1200 x 630)", name: "cover", widget: "image", required: false}
+      - {label: "Order on the same day (optional)", name: "order", widget: "number", required: false}
+      - {label: "Draft (do not show on the site)", name: "draft", widget: "boolean", default: false, required: false}
+      - {label: "Article", name: "body", widget: "markdown"}
+  - name: "blog_settings"
+    label: "Blog settings"
+    files:
+      - name: "ads"
+        label: "Google ads"
+        file: "content/blog-settings.json"
+        format: "json"
+        fields:
+          - {label: "AdSense publisher ID", name: "adsense_publisher_id", widget: "string", required: false, pattern: ["^((ca-)?pub-[0-9]{16})?$", "It looks like pub- followed by 16 numbers"], hint: "Copy it from your AdSense account. Leave empty to show no ads."}
   - name: "site"
     label: "Website"
     files:

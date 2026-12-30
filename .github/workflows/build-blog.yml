@@ -1,0 +1,26 @@
+name: Build blog
+# Rebuilds the blog pages whenever an article or setting is saved in the admin panel.
+on:
+  push:
+    branches: [main]
+    paths: ['content/blog/**', 'content/pages/**', 'content/blog-settings.json', 'tools/**']
+permissions:
+  contents: write
+concurrency: build-blog
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci --prefix tools && npm run build --prefix tools
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -m "Rebuild blog pages"
+          git pull --rebase origin main
+          git push
